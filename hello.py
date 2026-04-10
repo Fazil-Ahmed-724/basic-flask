@@ -31,16 +31,16 @@ def render_html_file():
 
    return render_template('index.html',name = name, age = age, my_list=my_list, dict=dict)
 # -------------- request post method --------------  
-@app.route('/form_submit', methods=['GET','POST'])
-def render_html_file():
-   if request.method == 'GET':
-      return render_template('form.html')
-   elif request.method == 'POST':
-      username = request.form.get('username')
-      password = request.form.get('password')
-      return f"Username: {username}, Password: {password}"
-   else:
-      return "request type not found"
+# @app.route('/form_submit', methods=['GET','POST'])
+# def render_html_file():
+#    if request.method == 'GET':
+#       return render_template('form.html')
+#    elif request.method == 'POST':
+#       username = request.form.get('username')
+#       password = request.form.get('password')
+#       return f"Username: {username}, Password: {password}"
+#    else:
+#       return "request type not found"
 
 
 if __name__ == '__main__':
