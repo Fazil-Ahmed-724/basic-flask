@@ -1,7 +1,7 @@
 {% extends "basic.html" %}
 {% block title %} Form - Title {% endblock %}
 {% block content %}
-<form method="POST" action="{{ url_for('render_html_file') }}">
+<form method="POST" action="{{ url_for('form_submit') }}">
     <label>User name:</label><br>
     <input type="text" name="username"><br>
 

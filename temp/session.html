@@ -1,0 +1,11 @@
+{% extends "basic.html" %}
+{% block title %} Set Session - Title {% endblock %}
+{% block content %}
+    <h1>{{message}}</h1>
+    <p>Name: {{name or 'Not set'}}</p>
+    <p>Age: {{age or 'Not set'}}</p>
+    <a href="{{ url_for('get_session') }}">Get Session</a>
+    <a href="{{ url_for('set_session') }}">Set Session</a>
+    <a href="{{ url_for('clear_session') }}">Clear Session</a>
+
+{% endblock %}

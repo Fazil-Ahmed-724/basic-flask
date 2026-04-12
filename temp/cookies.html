@@ -1,0 +1,11 @@
+{% extends "basic.html" %}
+{% block title %} Set Cookie - Title {% endblock %}
+{% block content %}
+    <h1>{{message}}</h1>
+    <p>Name: {{name or 'Not set'}}</p>
+    <p>Age: {{age or 'Not set'}}</p>
+    <a href="{{ url_for('get_cookie') }}">Get Cookie</a>
+    <a href="{{ url_for('set_cookie') }}">Set Cookie</a>
+    <a href="{{ url_for('clear_cookie') }}">Clear Cookie</a>
+
+{% endblock %}
