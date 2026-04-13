@@ -1,0 +1,15 @@
+{% extends "basic.html" %}
+{% block title %} Update Person {% endblock %}
+{% block content %}
+    <h1>Update Person</h1>
+    <button onclick="window.location.href='/people'">Back to People List</button><br><br>
+    <form method="POST" action="/people-update/{{ person.pid }}">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" value="{{ person.name }}" required><br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" value="{{ person.age }}" required><br><br>
+        <label for="job">Job:</label>
+        <input type="text" id="job" name="job" value="{{ person.job }}" required><br><br>
+        <input type="submit" value="Update Person">
+    </form>
+{% endblock %}

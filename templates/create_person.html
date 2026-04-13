@@ -1,0 +1,15 @@
+{% extends "basic.html" %}
+{% block title %} Create Person {% endblock %}
+{% block content %}
+    <h1>Create Person</h1>
+    <button onclick="window.location.href='/people'">Back to People List</button><br><br>
+    <form method="POST" action="/people/create">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" required><br><br>
+        <label for="job">Job:</label>
+        <input type="text" id="job" name="job" required><br><br>
+        <input type="submit" value="Create Person">
+    </form>
+{% endblock %}

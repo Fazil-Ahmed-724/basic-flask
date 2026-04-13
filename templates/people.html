@@ -1,0 +1,32 @@
+{% extends "basic.html" %}
+{% block title %} List People {% endblock %}
+{% block content %}
+    <h1>List People</h1>
+    <button onclick="window.location.href='/people/create'">Create New Person</button>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Job</th>
+            <th>Actions</th>
+        </tr>
+        {% for person in people %}
+            <tr>
+                <td>{{ person.name }}</td>
+                <td>{{ person.age }}</td>
+                <td>{{ person.job }}</td>
+                <td>
+                    <form method="GET" action="/people-update/{{ person.pid }}" style="display:inline;">
+                        <input type="submit" value="Update">
+                    </form>
+                    <form method="POST" action="/people-delete/{{ person.pid }}" style="display:inline;">
+                        <input type="submit" value="Delete">
+                    </form>
+                </td>
+            </tr>
+        {% else %}
+            <tr>
+                <td colspan="4">No people found.</td>
+            </tr>
+        {% endfor %}
+{% endblock %}
